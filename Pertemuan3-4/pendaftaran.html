@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-color: aqua;
+        }
+    </style>
+<title>Form Registrasi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Formulir Pendaftaran Ekstrakurikuler</h1>
+
+
+<form action="proses.php" method="POST" enctype="multipart/form-data">
+<label for="nama">Nama Lengkap:</label><br>
+<input type="text" id="nama" name="nama" required><br><br>
+
+<label for="email">E-mail:</label><br>
+<input type="email" id="email" name="email" required><br><br>
+
+<label for="Kelas">Kelas:</label><br>
+<input type="Kelas" id="Kelas" name="Kelas" required><br><br>
+
+<label>Ekstrakurikuler: </label><br>
+<div><input type="checkbox" id="Ekskul" value="Jepang"required>Jepang</div>
+<div></div><input type="checkbox" id="Ekskul" value="Pramuka">Pramuka</div>
+<div><input type="checkbox" id="Ekskul" value="Jawa">Jawa</div>
+<div><input type="checkbox" id="Ekskul" value="Badminton">Badminton</div>
+<div><input type="checkbox" id="Ekskul" value="English">English</div>
+<br><br>
+
+
+<label>Jenis Kelamin:</label><br>
+<input type="radio" name="gender" value="Laki-laki" required> Laki-laki
+<input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+
+<label>Hobi:</label><br>
+<input type="checkbox" name="hobi[]" value="Membaca" required> Membaca
+<input type="checkbox" name="hobi[]" value="Coding"> Coding
+<input type="checkbox" name="hobi[]" value="Gaming"> Gaming
+<input type="checkbox" name="hobi[]" value="Gaming"> Belajar
+<input type="checkbox" name="hobi[]" value="Gaming"> Renang<br><br>
+
+<label for="Jurusan">Jurusan:</label><br>
+<select name="Jurusan" id="Jurusan" required>
+<option value="">--Pilih Jurusan--</option>
+<option value="RPL">Rekayasa Perangkat Lunak</option>
+<option value="DKV">Desain komunikasi visual</option>
+<option value="PB">Perbankan</option>
+<option value="AKL">Akutansi keuangan & Lembaga</option>
+<option value="TM">Teknik Mekatronika</option>
+<option value="TKJ">Teknik Komunikasi & Jaringan</option>
+</select><br><br>
+
+<label for="foto" aria-required="true">Upload Foto:</label><br>
+<input type="file" name="foto" accept="image/*"><br><br>
+
+<label for="alamat">Alamat:</label><br>
+<textarea name="alamat" id="alamat" rows="4" cols="40" required></textarea><br><br>
+
+<label for="deskripsi">Deskripsi minat & bakat: </label><br>
+<textarea name="deskripsi" id="Deskripsi" rows="4" cols="40" required></textarea><br><br>
+
+<input type="submit" value="Kirim">
+<input type="reset" value="Clear">
+</form>
+
+</body>
+</html>
